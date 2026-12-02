@@ -1,6 +1,6 @@
 # Rathi Ghosh
 
-**Full-Stack Engineer**
+**Engineer**
 
 I build production-ready web applications and AI-powered products.  
 Strong focus on clean backend architecture, modern frontend, and practical AI integration.
@@ -12,9 +12,8 @@ Strong focus on clean backend architecture, modern frontend, and practical AI in
 ### Currently
 
 - Building **[x-pert2](https://github.com/rat-sh/x-pert2)** — An educating software for teacher and student.(On going)
-- Researching Post-Quantum Cryptography  
-- Open to full-stack and backend roles with AI components
-
+- Building **[KDS+POS](https://github.com/rat-sh/KDS-POS)** — An online kitchen to dining table system flow.(On going)
+- Building **[Solar_Bear](https://github.com/rat-sh/solar_bear)** — An online IDE for me.(On going)
 ---
 
 ### Tech Stack with AI uses
